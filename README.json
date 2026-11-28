@@ -673,7 +673,7 @@
             "open_issues": 259,
             "owner": "ramboxapp",
             "repo": "community-edition",
-            "stars": 6377,
+            "stars": 6376,
             "topics": [
               "custom-services",
               "discord",
@@ -854,7 +854,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:59:56.765Z",
+    "last_updated": "2026-11-28T21:54:43.770Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of ExtJS resources.",
