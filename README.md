@@ -122,7 +122,7 @@ Contributions are welcomes. Add links through [pull requests](https://github.com
 * [GeoExt](https://github.com/geoext/geoext3) ⭐ 141 | 🐛 32 | 🌐 JavaScript | 📅 2025-01-31 - A JavaScript framework that combines the GIS functionality of OpenLayers with all features of the ExtJS library.
 * [Kitto2](https://github.com/EtheaDev/kitto2) ⚠️ Archived - A tool to build web interfaces with ExtJS 6 and Delphi.
 * [Slate](https://github.com/SlateFoundation/slate) ⭐ 68 | 🐛 50 | 🌐 JavaScript | 📅 2026-11-30 - An open-source foundation for schools.
-* [Koala](https://github.com/koala-framework/koala-framework) ⭐ 63 | 🐛 48 | 🌐 PHP | 📅 2026-10-23 - Framework and CMS based on Zend Framework and ExtJS.
+* [Koala](https://github.com/koala-framework/koala-framework) ⭐ 63 | 🐛 48 | 🌐 PHP | 📅 2026-12-01 - Framework and CMS based on Zend Framework and ExtJS.
 * [Lino](https://github.com/lino-framework/lino) ⚠️ Archived - A web application framework using Django and ExtJS.
 * [DVelum](https://github.com/dvelum/dvelum) ⭐ 22 | 🐛 0 | 🌐 PHP | 📅 2022-02-06 - Professional PHP/ExtJS-based web development platform.
 * [Jahia](https://github.com/Jahia) - Comprehensive and integrated open-source Java Digital Experience Platform.
@@ -160,4 +160,4 @@ Contributions are welcomes. Add links through [pull requests](https://github.com
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
